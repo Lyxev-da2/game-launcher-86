@@ -1,0 +1,103 @@
+{
+  "source": "uploaded code archive",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "React browser game",
+      "outcome": "Run original Clover Roll inside TanStack",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "schema",
+      "source": "No database calls or schema in archive",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "records",
+      "source": "Browser-local game saves only",
+      "outcome": "Preserve original save behavior",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "auth identities",
+      "source": "No sign-in provider",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "authorization",
+      "source": "Local game admin tools only",
+      "outcome": "Preserve local tools, no server permissions",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "uploaded file bytes",
+      "source": "Game graphics generated in source",
+      "outcome": "Import source graphics",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "external providers",
+      "source": "No external service calls",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "public endpoints",
+      "source": "None",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "callbacks",
+      "source": "None",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "webhooks",
+      "source": "None",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "schedules",
+      "source": "Browser gameplay timers",
+      "outcome": "Preserve game timers",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "secrets",
+      "source": "No environment variables",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "cutover",
+      "source": "New preview",
+      "outcome": "Open game at /",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "verification",
+      "source": "Original game",
+      "outcome": "Browser verified original UI, manual roll, shop, collection, reload persistence and no runtime errors. Full progression not exercised.",
+      "status": "verified",
+      "next_action": null
+    }
+  ]
+}
